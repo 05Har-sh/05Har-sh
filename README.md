@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Open to Backend Developer and SDE roles for 2027 graduates</strong>
+  <strong>Open to Backend Developer and SDE roles</strong>
 </p>
 
 <p align="center">
